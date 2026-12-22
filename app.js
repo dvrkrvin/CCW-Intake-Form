@@ -149,6 +149,8 @@ createApp({
                 { id: 'headset_tightening', category: 'Brakes, Steering & Controls', name: 'Headset / Steering Stem Tightening', minutes: 15 },
                 { id: 'brake_pads_front', category: 'Brakes, Steering & Controls', name: 'Front Brake Pad Replacement', minutes: 15 },
                 { id: 'brake_pads_rear', category: 'Brakes, Steering & Controls', name: 'Rear Brake Pad Replacement', minutes: 15 },
+                { id: 'brake_bleed_front', category: 'Brakes, Steering & Controls', name: 'Front Brake Bleed', minutes: 15 },
+                { id: 'brake_bleed_rear', category: 'Brakes, Steering & Controls', name: 'Rear Brake Bleed', minutes: 15 },
                 { id: 'chain_service', category: 'Drivetrain', name: 'Chain Service (Cleaning, Lubricating, and Checking/Setting Tension)', minutes: 15 },
                 { id: 'belt_tension', category: 'Drivetrain', name: 'Primary Belt Tension Adjustment', minutes: 10 },
                 { id: 'safety_inspection', category: 'Inspections', name: 'Safety Inspection & Full-Frame Torque-Spec Bolt Check', minutes: 20 }
